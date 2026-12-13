@@ -1,13 +1,13 @@
 # Distributed under the OSI-approved BSD 3-Clause License.  See accompanying
-# file Copyright.txt or https://cmake.org/licensing for details.
+# file LICENSE.rst or https://cmake.org/licensing for details.
 
 cmake_minimum_required(VERSION ${CMAKE_VERSION}) # this file comes with cmake
 
-if(EXISTS "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitclone-lastrun.txt" AND EXISTS "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitinfo.txt" AND
-  "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitclone-lastrun.txt" IS_NEWER_THAN "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitinfo.txt")
+if(EXISTS "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitclone-lastrun.txt" AND EXISTS "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitinfo.txt" AND
+  "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitclone-lastrun.txt" IS_NEWER_THAN "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitinfo.txt")
   message(VERBOSE
     "Avoiding repeated git clone, stamp file is up to date: "
-    "'/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitclone-lastrun.txt'"
+    "'C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitclone-lastrun.txt'"
   )
   return()
 endif()
@@ -22,22 +22,27 @@ else()
 endif()
 
 execute_process(
-  COMMAND ${CMAKE_COMMAND} -E rm -rf "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-src"
+  COMMAND ${CMAKE_COMMAND} -E rm -rf "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-src"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
 if(error_code)
-  message(FATAL_ERROR "Failed to remove directory: '/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-src'")
+  message(FATAL_ERROR "Failed to remove directory: 'C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-src'")
 endif()
 
-# try the clone 3 times in case there is an odd git clone issue
+# try the clone 1 + N times in case there is an odd git clone issue
 set(error_code 1)
 set(number_of_tries 0)
-while(error_code AND number_of_tries LESS 3)
+math(EXPR max_tries "1 + 2")
+while(error_code AND number_of_tries LESS ${max_tries})
+  if(number_of_tries GREATER 0 AND 0 GREATER 0)
+    message(STATUS "Retry #${number_of_tries}, waiting 0 seconds before next attempt...")
+    execute_process(COMMAND ${CMAKE_COMMAND} -E sleep 0)
+  endif()
   execute_process(
-    COMMAND "/usr/bin/git"
+    COMMAND "C:/Program Files/Git/cmd/git.exe"
             clone --no-checkout --config "advice.detachedHead=false" "https://github.com/dsmtE/terminal_ctrl" "terminal_ctrl-src"
-    WORKING_DIRECTORY "/home/sebus/Documents/C++/projet-snake/build/_deps"
+    WORKING_DIRECTORY "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps"
     RESULT_VARIABLE error_code
     ${maybe_show_command}
   )
@@ -47,13 +52,13 @@ if(number_of_tries GREATER 1)
   message(NOTICE "Had to git clone more than once: ${number_of_tries} times.")
 endif()
 if(error_code)
-  message(FATAL_ERROR "Failed to clone repository: 'https://github.com/dsmtE/terminal_ctrl'")
+  message(FATAL_ERROR "Failed to clone repository:\n  'https://github.com/dsmtE/terminal_ctrl'")
 endif()
 
 execute_process(
-  COMMAND "/usr/bin/git"
+  COMMAND "C:/Program Files/Git/cmd/git.exe"
           checkout "a911d289c86f812f02de5e16b4d39992b1d117cd" --
-  WORKING_DIRECTORY "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-src"
+  WORKING_DIRECTORY "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-src"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
@@ -64,24 +69,24 @@ endif()
 set(init_submodules TRUE)
 if(init_submodules)
   execute_process(
-    COMMAND "/usr/bin/git" 
+    COMMAND "C:/Program Files/Git/cmd/git.exe" 
             submodule update --recursive --init 
-    WORKING_DIRECTORY "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-src"
+    WORKING_DIRECTORY "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-src"
     RESULT_VARIABLE error_code
     ${maybe_show_command}
   )
 endif()
 if(error_code)
-  message(FATAL_ERROR "Failed to update submodules in: '/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-src'")
+  message(FATAL_ERROR "Failed to update submodules in: 'C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-src'")
 endif()
 
 # Complete success, update the script-last-run stamp file:
 #
 execute_process(
-  COMMAND ${CMAKE_COMMAND} -E copy "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitinfo.txt" "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitclone-lastrun.txt"
+  COMMAND ${CMAKE_COMMAND} -E copy "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitinfo.txt" "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitclone-lastrun.txt"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
 if(error_code)
-  message(FATAL_ERROR "Failed to copy script-last-run stamp file: '/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitclone-lastrun.txt'")
+  message(FATAL_ERROR "Failed to copy script-last-run stamp file: 'C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-gitclone-lastrun.txt'")
 endif()

@@ -1,8 +1,8 @@
-# Install script for directory: /home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild
+# Install script for directory: C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/usr/local")
+  set(CMAKE_INSTALL_PREFIX "C:/Program Files (x86)/terminal_ctrl-populate")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -27,11 +27,6 @@ if(NOT CMAKE_INSTALL_COMPONENT)
   endif()
 endif()
 
-# Install shared libraries without execute permission?
-if(NOT DEFINED CMAKE_INSTALL_SO_NO_EXE)
-  set(CMAKE_INSTALL_SO_NO_EXE "1")
-endif()
-
 # Is this installation the result of a crosscompile?
 if(NOT DEFINED CMAKE_CROSSCOMPILING)
   set(CMAKE_CROSSCOMPILING "FALSE")
@@ -40,7 +35,7 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/install_local_manifest.txt"
+  file(WRITE "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
 if(CMAKE_INSTALL_COMPONENT)
@@ -56,6 +51,6 @@ else()
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

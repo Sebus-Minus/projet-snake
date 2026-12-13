@@ -4,8 +4,8 @@ events:
   -
     kind: "message-v1"
     backtrace:
-      - "/usr/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:218 (message)"
       - "CMakeLists.txt:16 (project)"
     message: |
-      The system is: Linux - 6.12.121+deb13-amd64 - x86_64
+      The system is: Windows - 10.0.19045 - AMD64
 ...

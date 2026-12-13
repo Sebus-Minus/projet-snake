@@ -3,9 +3,9 @@
 # No other meaning or use of this file is supported.
 
 method=git
-command=/usr/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/tmp/terminal_ctrl-populate-gitclone.cmake
-source_dir=/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-src
-work_dir=/home/sebus/Documents/C++/projet-snake/build/_deps
+command=C:/WinLibs/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/tmp/terminal_ctrl-populate-gitclone.cmake
+source_dir=C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-src
+work_dir=C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps
 repository=https://github.com/dsmtE/terminal_ctrl
 remote=origin
 init_submodules=TRUE

@@ -4,20 +4,162 @@ events:
   -
     kind: "message-v1"
     backtrace:
-      - "/usr/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:218 (message)"
       - "CMakeLists.txt:2 (project)"
     message: |
-      The system is: Linux - 6.12.121+deb13-amd64 - x86_64
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeNinjaFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Program used to build from build.ninja files."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ninja-build"
+      - "ninja"
+      - "samu"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/ninja-build.com"
+      - "C:/WinLibs/bin/ninja-build.exe"
+      - "C:/WinLibs/bin/ninja-build"
+      - "C:/WinLibs/bin/ninja.com"
+    found: "C:/WinLibs/bin/ninja.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/WinLibs/share/cmake-4.4/Modules/"
+    found: "C:/WinLibs/share/cmake-4.4/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
   -
     kind: "message-v1"
     backtrace:
-      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
-      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
       - "CMakeLists.txt:2 (project)"
     message: |
       Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
-      Compiler: /usr/bin/g++ 
+      Compiler: C:/WinLibs/bin/g++.exe 
       Build flags: 
       Id flags:  
       
@@ -25,270 +167,2237 @@ events:
       0
       
       
-      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
       
       The CXX compiler identification is GNU, found in:
-        /home/sebus/Documents/C++/projet-snake/build/CMakeFiles/3.31.6/CompilerIdCXX/a.out
+        C:/Users/sebas/Documents/GitHub/projet-snake/build/CMakeFiles/4.4.4/CompilerIdCXX/a.exe
       
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/ar.com"
+    found: "C:/WinLibs/bin/ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/ranlib.com"
+    found: "C:/WinLibs/bin/ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/strip.com"
+    found: "C:/WinLibs/bin/strip.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/ld.com"
+    found: "C:/WinLibs/bin/ld.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/nm.com"
+    found: "C:/WinLibs/bin/nm.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/objdump.com"
+    found: "C:/WinLibs/bin/objdump.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/objcopy.com"
+    found: "C:/WinLibs/bin/objcopy.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/readelf.com"
+    found: "C:/WinLibs/bin/readelf.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/dlltool.com"
+    found: "C:/WinLibs/bin/dlltool.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/addr2line.com"
+    found: "C:/WinLibs/bin/addr2line.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/tapi.com"
+      - "C:/WinLibs/bin/tapi.exe"
+      - "C:/WinLibs/bin/tapi"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/tapi.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/tapi.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/tapi"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/tapi.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/tapi.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/tapi"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/tapi.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/tapi.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/tapi"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/tapi.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/tapi.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/tapi"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/tapi.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/tapi.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/tapi"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/tapi.com"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/tapi.exe"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/tapi"
+      - "C:/Windows/System32/tapi.com"
+      - "C:/Windows/System32/tapi.exe"
+      - "C:/Windows/System32/tapi"
+      - "C:/Windows/tapi.com"
+      - "C:/Windows/tapi.exe"
+      - "C:/Windows/tapi"
+      - "C:/Windows/System32/wbem/tapi.com"
+      - "C:/Windows/System32/wbem/tapi.exe"
+      - "C:/Windows/System32/wbem/tapi"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi"
+      - "C:/Windows/System32/OpenSSH/tapi.com"
+      - "C:/Windows/System32/OpenSSH/tapi.exe"
+      - "C:/Windows/System32/OpenSSH/tapi"
+      - "C:/Program Files/dotnet/tapi.com"
+      - "C:/Program Files/dotnet/tapi.exe"
+      - "C:/Program Files/dotnet/tapi"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/tapi.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/tapi.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/tapi"
+      - "C:/Program Files (x86)/dotnet/tapi.com"
+      - "C:/Program Files (x86)/dotnet/tapi.exe"
+      - "C:/Program Files (x86)/dotnet/tapi"
+      - "C:/Program Files/playit_gg/bin/tapi.com"
+      - "C:/Program Files/playit_gg/bin/tapi.exe"
+      - "C:/Program Files/playit_gg/bin/tapi"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/tapi.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/tapi.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/tapi"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/tapi.com"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/tapi.exe"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/tapi"
+      - "C:/Program Files/Git/cmd/tapi.com"
+      - "C:/Program Files/Git/cmd/tapi.exe"
+      - "C:/Program Files/Git/cmd/tapi"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/tapi.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/tapi.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/tapi"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/tapi.com"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/tapi.exe"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/tapi"
+      - "C:/Users/sebas/.dotnet/tools/tapi.com"
+      - "C:/Users/sebas/.dotnet/tools/tapi.exe"
+      - "C:/Users/sebas/.dotnet/tools/tapi"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/tapi.com"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/tapi.exe"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/tapi"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/tapi.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/tapi.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-16.2"
+      - "gcc-ar-16"
+      - "gcc-ar16"
+      - "gcc-ar"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/gcc-ar-16.2.com"
+      - "C:/WinLibs/bin/gcc-ar-16.2.exe"
+      - "C:/WinLibs/bin/gcc-ar-16.2"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ar-16.2.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ar-16.2.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ar-16.2"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ar-16.2.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ar-16.2.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ar-16.2"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.2.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.2.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.2"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-16.2.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-16.2.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-16.2"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-16.2.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-16.2.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-16.2"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ar-16.2.com"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ar-16.2.exe"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ar-16.2"
+      - "C:/Windows/System32/gcc-ar-16.2.com"
+      - "C:/Windows/System32/gcc-ar-16.2.exe"
+      - "C:/Windows/System32/gcc-ar-16.2"
+      - "C:/Windows/gcc-ar-16.2.com"
+      - "C:/Windows/gcc-ar-16.2.exe"
+      - "C:/Windows/gcc-ar-16.2"
+      - "C:/Windows/System32/wbem/gcc-ar-16.2.com"
+      - "C:/Windows/System32/wbem/gcc-ar-16.2.exe"
+      - "C:/Windows/System32/wbem/gcc-ar-16.2"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.2.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.2.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.2"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.2.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.2.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.2"
+      - "C:/Program Files/dotnet/gcc-ar-16.2.com"
+      - "C:/Program Files/dotnet/gcc-ar-16.2.exe"
+      - "C:/Program Files/dotnet/gcc-ar-16.2"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-16.2.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-16.2.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-16.2"
+      - "C:/Program Files (x86)/dotnet/gcc-ar-16.2.com"
+      - "C:/Program Files (x86)/dotnet/gcc-ar-16.2.exe"
+      - "C:/Program Files (x86)/dotnet/gcc-ar-16.2"
+      - "C:/Program Files/playit_gg/bin/gcc-ar-16.2.com"
+      - "C:/Program Files/playit_gg/bin/gcc-ar-16.2.exe"
+      - "C:/Program Files/playit_gg/bin/gcc-ar-16.2"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ar-16.2.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ar-16.2.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ar-16.2"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ar-16.2.com"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ar-16.2.exe"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ar-16.2"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.2.com"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.2.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.2"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ar-16.2.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ar-16.2.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ar-16.2"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2.com"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2.exe"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ar-16.2.com"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ar-16.2.exe"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ar-16.2"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ar-16.2.com"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ar-16.2.exe"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ar-16.2"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.2.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.2.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.2"
+      - "C:/WinLibs/bin/gcc-ar-16.com"
+      - "C:/WinLibs/bin/gcc-ar-16.exe"
+      - "C:/WinLibs/bin/gcc-ar-16"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ar-16.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ar-16.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ar-16"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ar-16.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ar-16.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ar-16"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-16.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-16.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-16"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-16.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-16.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-16"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ar-16.com"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ar-16.exe"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ar-16"
+      - "C:/Windows/System32/gcc-ar-16.com"
+      - "C:/Windows/System32/gcc-ar-16.exe"
+      - "C:/Windows/System32/gcc-ar-16"
+      - "C:/Windows/gcc-ar-16.com"
+      - "C:/Windows/gcc-ar-16.exe"
+      - "C:/Windows/gcc-ar-16"
+      - "C:/Windows/System32/wbem/gcc-ar-16.com"
+      - "C:/Windows/System32/wbem/gcc-ar-16.exe"
+      - "C:/Windows/System32/wbem/gcc-ar-16"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16"
+      - "C:/Program Files/dotnet/gcc-ar-16.com"
+      - "C:/Program Files/dotnet/gcc-ar-16.exe"
+      - "C:/Program Files/dotnet/gcc-ar-16"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-16.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-16.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-16"
+      - "C:/Program Files (x86)/dotnet/gcc-ar-16.com"
+      - "C:/Program Files (x86)/dotnet/gcc-ar-16.exe"
+      - "C:/Program Files (x86)/dotnet/gcc-ar-16"
+      - "C:/Program Files/playit_gg/bin/gcc-ar-16.com"
+      - "C:/Program Files/playit_gg/bin/gcc-ar-16.exe"
+      - "C:/Program Files/playit_gg/bin/gcc-ar-16"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ar-16.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ar-16.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ar-16"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ar-16.com"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ar-16.exe"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ar-16"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.com"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar-16"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ar-16.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ar-16.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ar-16"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.com"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.exe"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ar-16"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ar-16.com"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ar-16.exe"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ar-16"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ar-16.com"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ar-16.exe"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ar-16"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16"
+      - "C:/WinLibs/bin/gcc-ar16.com"
+      - "C:/WinLibs/bin/gcc-ar16.exe"
+      - "C:/WinLibs/bin/gcc-ar16"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ar16.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ar16.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ar16"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ar16.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ar16.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ar16"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar16.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar16.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar16"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar16.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar16.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar16"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar16.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar16.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar16"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ar16.com"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ar16.exe"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ar16"
+      - "C:/Windows/System32/gcc-ar16.com"
+      - "C:/Windows/System32/gcc-ar16.exe"
+      - "C:/Windows/System32/gcc-ar16"
+      - "C:/Windows/gcc-ar16.com"
+      - "C:/Windows/gcc-ar16.exe"
+      - "C:/Windows/gcc-ar16"
+      - "C:/Windows/System32/wbem/gcc-ar16.com"
+      - "C:/Windows/System32/wbem/gcc-ar16.exe"
+      - "C:/Windows/System32/wbem/gcc-ar16"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar16.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar16.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar16"
+      - "C:/Windows/System32/OpenSSH/gcc-ar16.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar16.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar16"
+      - "C:/Program Files/dotnet/gcc-ar16.com"
+      - "C:/Program Files/dotnet/gcc-ar16.exe"
+      - "C:/Program Files/dotnet/gcc-ar16"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar16.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar16.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar16"
+      - "C:/Program Files (x86)/dotnet/gcc-ar16.com"
+      - "C:/Program Files (x86)/dotnet/gcc-ar16.exe"
+      - "C:/Program Files (x86)/dotnet/gcc-ar16"
+      - "C:/Program Files/playit_gg/bin/gcc-ar16.com"
+      - "C:/Program Files/playit_gg/bin/gcc-ar16.exe"
+      - "C:/Program Files/playit_gg/bin/gcc-ar16"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ar16.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ar16.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ar16"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ar16.com"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ar16.exe"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ar16"
+      - "C:/Program Files/Git/cmd/gcc-ar16.com"
+      - "C:/Program Files/Git/cmd/gcc-ar16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar16"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ar16.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ar16.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ar16"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ar16.com"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ar16.exe"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ar16"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ar16.com"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ar16.exe"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ar16"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ar16.com"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ar16.exe"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ar16"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16"
+      - "C:/WinLibs/bin/gcc-ar.com"
+    found: "C:/WinLibs/bin/gcc-ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-16.2"
+      - "gcc-ranlib-16"
+      - "gcc-ranlib16"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/gcc-ranlib-16.2.com"
+      - "C:/WinLibs/bin/gcc-ranlib-16.2.exe"
+      - "C:/WinLibs/bin/gcc-ranlib-16.2"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ranlib-16.2.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ranlib-16.2"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ranlib-16.2.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ranlib-16.2"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.2.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.2"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-16.2.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-16.2.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-16.2"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-16.2.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-16.2.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-16.2"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ranlib-16.2.com"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ranlib-16.2"
+      - "C:/Windows/System32/gcc-ranlib-16.2.com"
+      - "C:/Windows/System32/gcc-ranlib-16.2.exe"
+      - "C:/Windows/System32/gcc-ranlib-16.2"
+      - "C:/Windows/gcc-ranlib-16.2.com"
+      - "C:/Windows/gcc-ranlib-16.2.exe"
+      - "C:/Windows/gcc-ranlib-16.2"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.2.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.2.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.2"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.2.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.2.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.2"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.2.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.2.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.2"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.2.com"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.2"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-16.2.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-16.2.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-16.2"
+      - "C:/Program Files (x86)/dotnet/gcc-ranlib-16.2.com"
+      - "C:/Program Files (x86)/dotnet/gcc-ranlib-16.2.exe"
+      - "C:/Program Files (x86)/dotnet/gcc-ranlib-16.2"
+      - "C:/Program Files/playit_gg/bin/gcc-ranlib-16.2.com"
+      - "C:/Program Files/playit_gg/bin/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/playit_gg/bin/gcc-ranlib-16.2"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ranlib-16.2.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ranlib-16.2"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ranlib-16.2.com"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ranlib-16.2.exe"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ranlib-16.2"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.2.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.2"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.2.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.2.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.2"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2.com"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2.exe"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ranlib-16.2.com"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ranlib-16.2.exe"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ranlib-16.2"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ranlib-16.2.com"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ranlib-16.2.exe"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ranlib-16.2"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.2.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.2.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.2"
+      - "C:/WinLibs/bin/gcc-ranlib-16.com"
+      - "C:/WinLibs/bin/gcc-ranlib-16.exe"
+      - "C:/WinLibs/bin/gcc-ranlib-16"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ranlib-16.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ranlib-16.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ranlib-16"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ranlib-16.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ranlib-16.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ranlib-16"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-16.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-16.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-16"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-16.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-16.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-16"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ranlib-16.com"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ranlib-16.exe"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ranlib-16"
+      - "C:/Windows/System32/gcc-ranlib-16.com"
+      - "C:/Windows/System32/gcc-ranlib-16.exe"
+      - "C:/Windows/System32/gcc-ranlib-16"
+      - "C:/Windows/gcc-ranlib-16.com"
+      - "C:/Windows/gcc-ranlib-16.exe"
+      - "C:/Windows/gcc-ranlib-16"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.com"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.exe"
+      - "C:/Program Files/dotnet/gcc-ranlib-16"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-16.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-16.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-16"
+      - "C:/Program Files (x86)/dotnet/gcc-ranlib-16.com"
+      - "C:/Program Files (x86)/dotnet/gcc-ranlib-16.exe"
+      - "C:/Program Files (x86)/dotnet/gcc-ranlib-16"
+      - "C:/Program Files/playit_gg/bin/gcc-ranlib-16.com"
+      - "C:/Program Files/playit_gg/bin/gcc-ranlib-16.exe"
+      - "C:/Program Files/playit_gg/bin/gcc-ranlib-16"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ranlib-16.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ranlib-16.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ranlib-16"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ranlib-16.com"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ranlib-16.exe"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ranlib-16"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.com"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.exe"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ranlib-16.com"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ranlib-16.exe"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ranlib-16"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ranlib-16.com"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ranlib-16.exe"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ranlib-16"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16"
+      - "C:/WinLibs/bin/gcc-ranlib16.com"
+      - "C:/WinLibs/bin/gcc-ranlib16.exe"
+      - "C:/WinLibs/bin/gcc-ranlib16"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ranlib16.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ranlib16.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/gcc-ranlib16"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ranlib16.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ranlib16.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/gcc-ranlib16"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib16.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib16.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib16"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib16.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib16.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib16"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib16.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib16.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib16"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ranlib16.com"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ranlib16.exe"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/gcc-ranlib16"
+      - "C:/Windows/System32/gcc-ranlib16.com"
+      - "C:/Windows/System32/gcc-ranlib16.exe"
+      - "C:/Windows/System32/gcc-ranlib16"
+      - "C:/Windows/gcc-ranlib16.com"
+      - "C:/Windows/gcc-ranlib16.exe"
+      - "C:/Windows/gcc-ranlib16"
+      - "C:/Windows/System32/wbem/gcc-ranlib16.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib16.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib16"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib16.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib16.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib16"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib16.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib16.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib16"
+      - "C:/Program Files/dotnet/gcc-ranlib16.com"
+      - "C:/Program Files/dotnet/gcc-ranlib16.exe"
+      - "C:/Program Files/dotnet/gcc-ranlib16"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib16.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib16.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib16"
+      - "C:/Program Files (x86)/dotnet/gcc-ranlib16.com"
+      - "C:/Program Files (x86)/dotnet/gcc-ranlib16.exe"
+      - "C:/Program Files (x86)/dotnet/gcc-ranlib16"
+      - "C:/Program Files/playit_gg/bin/gcc-ranlib16.com"
+      - "C:/Program Files/playit_gg/bin/gcc-ranlib16.exe"
+      - "C:/Program Files/playit_gg/bin/gcc-ranlib16"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ranlib16.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ranlib16.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/gcc-ranlib16"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ranlib16.com"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ranlib16.exe"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/gcc-ranlib16"
+      - "C:/Program Files/Git/cmd/gcc-ranlib16.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib16"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ranlib16.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ranlib16.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/gcc-ranlib16"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16.com"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16.exe"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ranlib16.com"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ranlib16.exe"
+      - "C:/Users/sebas/.dotnet/tools/gcc-ranlib16"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ranlib16.com"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ranlib16.exe"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/gcc-ranlib16"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16"
+      - "C:/WinLibs/bin/gcc-ranlib.com"
+    found: "C:/WinLibs/bin/gcc-ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/Platform/Windows-GNU.cmake:167 (enable_language)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/Platform/Windows-GNU-CXX.cmake:2 (__windows_compiler_gnu)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "windres"
+      - "windres"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/WinLibs/bin/"
+      - "C:/WinLibs/sbin/"
+      - "C:/WinLibs/"
+      - "C:/Program Files (x86)/Snake/bin/"
+      - "C:/Program Files (x86)/Snake/sbin/"
+      - "C:/Program Files (x86)/Snake/"
+    searched_directories:
+      - "C:/WinLibs/bin/windres.com"
+    found: "C:/WinLibs/bin/windres.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Snake"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/WinLibs"
+        - "C:/Program Files (x86)/Snake"
   -
     kind: "try_compile-v1"
     backtrace:
-      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
-      - "/usr/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:2 (project)"
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/sebus/Documents/C++/projet-snake/build/CMakeFiles/CMakeScratch/TryCompile-5F0dWR"
-      binary: "/home/sebus/Documents/C++/projet-snake/build/CMakeFiles/CMakeScratch/TryCompile-5F0dWR"
+      source: "C:/Users/sebas/Documents/GitHub/projet-snake/build/CMakeFiles/CMakeScratch/TryCompile-s47vvw"
+      binary: "C:/Users/sebas/Documents/GitHub/projet-snake/build/CMakeFiles/CMakeScratch/TryCompile-s47vvw"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
       CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_EXE_LINKER_FLAGS: ""
     buildResult:
       variable: "CMAKE_CXX_ABI_COMPILED"
-      cached: true
+      cached: false
       stdout: |
-        Change Dir: '/home/sebus/Documents/C++/projet-snake/build/CMakeFiles/CMakeScratch/TryCompile-5F0dWR'
+        Change Dir: 'C:/Users/sebas/Documents/GitHub/projet-snake/build/CMakeFiles/CMakeScratch/TryCompile-s47vvw'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1b7f7/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_1b7f7.dir/build.make CMakeFiles/cmTC_1b7f7.dir/build
-        gmake[1]: Entering directory '/home/sebus/Documents/C++/projet-snake/build/CMakeFiles/CMakeScratch/TryCompile-5F0dWR'
-        Building CXX object CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/g++   -v -o CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): C:/WinLibs/bin/ninja.exe -v cmTC_1866a
+        [1/2] C:\\WinLibs\\bin\\g++.exe   -v -o CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj -c C:/WinLibs/share/cmake-4.4/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
-        COLLECT_GCC=/usr/bin/g++
-        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
-        OFFLOAD_TARGET_DEFAULT=1
-        Target: x86_64-linux-gnu
-        Configured with: ../src/configure -v --with-pkgversion='Debian 14.2.0-19' --with-bugurl=file:///usr/share/doc/gcc-14/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust --prefix=/usr --with-gcc-major-version-only --program-suffix=-14 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3
+        COLLECT_GCC=C:\\WinLibs\\bin\\g++.exe
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: x86_64-w64-mingw32
+        Configured with: ../configure --prefix=/D/Temp/_/inst_gcc-16.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/_/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
-        gcc version 14.2.0 (Debian 14.2.0-19) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1b7f7.dir/'
-         /usr/libexec/gcc/x86_64-linux-gnu/14/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_1b7f7.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/cccJE43b.s
-        GNU C++17 (Debian 14.2.0-19) version 14.2.0 (x86_64-linux-gnu)
-        	compiled by GNU C version 14.2.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.27-GMP
+        gcc version 16.2.0 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1866a.dir/'
+         C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -D_REENTRANT C:/WinLibs/share/cmake-4.4/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_1866a.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\sebas\\AppData\\Local\\Temp\\cckVvmeh.s
+        GNU C++20 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) version 16.2.0 (x86_64-w64-mingw32)
+        	compiled by GNU C version 16.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.28-GMP
         
-        warning: MPFR header version 4.2.1 differs from library version 4.2.2.
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
-        ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/14"
-        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
-        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/include-fixed/x86_64-linux-gnu"
-        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/include-fixed"
-        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/../../../../x86_64-linux-gnu/include"
+        ignoring duplicate directory "C:/WinLibs/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0"
+        ignoring duplicate directory "C:/WinLibs/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/x86_64-w64-mingw32"
+        ignoring duplicate directory "C:/WinLibs/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward"
+        ignoring duplicate directory "C:/WinLibs/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include"
+        ignoring nonexistent directory "D:/Temp/_/inst_gcc-16.2.0/share/gcc/include"
+        ignoring nonexistent directory "/D/Temp/_/inst_gcc-16.2.0/share/gcc/include"
+        ignoring duplicate directory "C:/WinLibs/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed"
+        ignoring duplicate directory "C:/WinLibs/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include"
+        ignoring nonexistent directory "/mingw/include"
         #include "..." search starts here:
         #include <...> search starts here:
-         /usr/include/c++/14
-         /usr/include/x86_64-linux-gnu/c++/14
-         /usr/include/c++/14/backward
-         /usr/lib/gcc/x86_64-linux-gnu/14/include
-         /usr/local/include
-         /usr/include/x86_64-linux-gnu
-         /usr/include
+         C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0
+         C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/x86_64-w64-mingw32
+         C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward
+         C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include
+         C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include
+         C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed
+         C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include
         End of search list.
-        Compiler executable checksum: a0e1d70a4b6c50c7ed1b3d36dfd3f9a4
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1b7f7.dir/'
-         as -v --64 -o CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o /tmp/cccJE43b.s
-        GNU assembler version 2.44 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.44
-        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/
-        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_1b7f7
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1b7f7.dir/link.txt --verbose=1
+        Compiler executable checksum: 444861d4cb08fde927369a9f8b0c420c
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1866a.dir/'
+         C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\sebas\\AppData\\Local\\Temp\\cckVvmeh.s
+        GNU assembler version 2.47 (x86_64-w64-mingw32) using BFD version (Binutils for MinGW-W64 x86_64, built by Brecht Sanders, r3) 2.47.20260726
+        COMPILER_PATH=C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/;C:/WinLibs/bin/../libexec/gcc/;C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/WinLibs/bin/../lib/gcc/;C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/;C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/;C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.'
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\WinLibs\\bin\\g++.exe  -v -Wl,-v CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_1866a.exe -Wl,--out-implib,libcmTC_1866a.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
         Using built-in specs.
-        COLLECT_GCC=/usr/bin/g++
-        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper
-        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
-        OFFLOAD_TARGET_DEFAULT=1
-        Target: x86_64-linux-gnu
-        Configured with: ../src/configure -v --with-pkgversion='Debian 14.2.0-19' --with-bugurl=file:///usr/share/doc/gcc-14/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust --prefix=/usr --with-gcc-major-version-only --program-suffix=-14 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3
+        COLLECT_GCC=C:\\WinLibs\\bin\\g++.exe
+        COLLECT_LTO_WRAPPER=C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: x86_64-w64-mingw32
+        Configured with: ../configure --prefix=/D/Temp/_/inst_gcc-16.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/_/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
-        gcc version 14.2.0 (Debian 14.2.0-19) 
-        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/
-        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1b7f7' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1b7f7.'
-         /usr/libexec/gcc/x86_64-linux-gnu/14/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccIepejh.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_1b7f7 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o
-        collect2 version 14.2.0
-        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccIepejh.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_1b7f7 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o
-        GNU ld (GNU Binutils for Debian) 2.44
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1b7f7' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1b7f7.'
-        /usr/bin/g++  -v -Wl,-v CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_1b7f7
-        gmake[1]: Leaving directory '/home/sebus/Documents/C++/projet-snake/build/CMakeFiles/CMakeScratch/TryCompile-5F0dWR'
+        gcc version 16.2.0 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 
+        COMPILER_PATH=C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/;C:/WinLibs/bin/../libexec/gcc/;C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/WinLibs/bin/../lib/gcc/;C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/;C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/;C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1866a.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1866a.'
+         C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\sebas\\AppData\\Local\\Temp\\ccvQ8qRf.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_1866a.exe C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/WinLibs/bin/../lib/gcc -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_1866a.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+        collect2 version 16.2.0
+        C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\sebas\\AppData\\Local\\Temp\\ccvQ8qRf.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_1866a.exe C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/WinLibs/bin/../lib/gcc -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_1866a.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+        GNU ld (Binutils for MinGW-W64 x86_64, built by Brecht Sanders, r3) 2.47.20260726
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1866a.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1866a.'
         
       exitCode: 0
   -
     kind: "message-v1"
     backtrace:
-      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
-      - "/usr/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:2 (project)"
     message: |
       Parsed CXX implicit include dir info: rv=done
         found start of include info
         found start of implicit include info
-          add: [/usr/include/c++/14]
-          add: [/usr/include/x86_64-linux-gnu/c++/14]
-          add: [/usr/include/c++/14/backward]
-          add: [/usr/lib/gcc/x86_64-linux-gnu/14/include]
-          add: [/usr/local/include]
-          add: [/usr/include/x86_64-linux-gnu]
-          add: [/usr/include]
+          add: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0]
+          add: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/x86_64-w64-mingw32]
+          add: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward]
+          add: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include]
+          add: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include]
+          add: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed]
+          add: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include]
         end of search list found
-        collapse include dir [/usr/include/c++/14] ==> [/usr/include/c++/14]
-        collapse include dir [/usr/include/x86_64-linux-gnu/c++/14] ==> [/usr/include/x86_64-linux-gnu/c++/14]
-        collapse include dir [/usr/include/c++/14/backward] ==> [/usr/include/c++/14/backward]
-        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/14/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/14/include]
-        collapse include dir [/usr/local/include] ==> [/usr/local/include]
-        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
-        collapse include dir [/usr/include] ==> [/usr/include]
-        implicit include dirs: [/usr/include/c++/14;/usr/include/x86_64-linux-gnu/c++/14;/usr/include/c++/14/backward;/usr/lib/gcc/x86_64-linux-gnu/14/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+        collapse include dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0] ==> [C:/WinLibs/include/c++/16.2.0]
+        collapse include dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/x86_64-w64-mingw32] ==> [C:/WinLibs/include/c++/16.2.0/x86_64-w64-mingw32]
+        collapse include dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward] ==> [C:/WinLibs/include/c++/16.2.0/backward]
+        collapse include dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include] ==> [C:/WinLibs/lib/gcc/x86_64-w64-mingw32/16.2.0/include]
+        collapse include dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include] ==> [C:/WinLibs/include]
+        collapse include dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed] ==> [C:/WinLibs/lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed]
+        collapse include dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include] ==> [C:/WinLibs/x86_64-w64-mingw32/include]
+        implicit include dirs: [C:/WinLibs/include/c++/16.2.0;C:/WinLibs/include/c++/16.2.0/x86_64-w64-mingw32;C:/WinLibs/include/c++/16.2.0/backward;C:/WinLibs/lib/gcc/x86_64-w64-mingw32/16.2.0/include;C:/WinLibs/include;C:/WinLibs/lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed;C:/WinLibs/x86_64-w64-mingw32/include]
       
       
   -
     kind: "message-v1"
     backtrace:
-      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
-      - "/usr/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:2 (project)"
     message: |
       Parsed CXX implicit link information:
-        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
-        ignore line: [Change Dir: '/home/sebus/Documents/C++/projet-snake/build/CMakeFiles/CMakeScratch/TryCompile-5F0dWR']
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: 'C:/Users/sebas/Documents/GitHub/projet-snake/build/CMakeFiles/CMakeScratch/TryCompile-s47vvw']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1b7f7/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_1b7f7.dir/build.make CMakeFiles/cmTC_1b7f7.dir/build]
-        ignore line: [gmake[1]: Entering directory '/home/sebus/Documents/C++/projet-snake/build/CMakeFiles/CMakeScratch/TryCompile-5F0dWR']
-        ignore line: [Building CXX object CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/g++   -v -o CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): C:/WinLibs/bin/ninja.exe -v cmTC_1866a]
+        ignore line: [[1/2] C:\\WinLibs\\bin\\g++.exe   -v -o CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj -c C:/WinLibs/share/cmake-4.4/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=/usr/bin/g++]
-        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
-        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
-        ignore line: [Target: x86_64-linux-gnu]
-        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 14.2.0-19' --with-bugurl=file:///usr/share/doc/gcc-14/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust --prefix=/usr --with-gcc-major-version-only --program-suffix=-14 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3]
+        ignore line: [COLLECT_GCC=C:\\WinLibs\\bin\\g++.exe]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: x86_64-w64-mingw32]
+        link line: [Configured with: ../configure --prefix=/D/Temp/_/inst_gcc-16.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/_/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe] ==> linker [Configured with: ../configure --prefix=/D/Temp/_/inst_gcc-16.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/_/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe]
+        ignore line: [Configured with: ../configure --prefix=/D/Temp/_/inst_gcc-16.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/_/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 14.2.0 (Debian 14.2.0-19) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1b7f7.dir/']
-        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/14/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_1b7f7.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/cccJE43b.s]
-        ignore line: [GNU C++17 (Debian 14.2.0-19) version 14.2.0 (x86_64-linux-gnu)]
-        ignore line: [	compiled by GNU C version 14.2.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: [gcc version 16.2.0 (MinGW-W64 x86_64-ucrt-posix-seh  built by Brecht Sanders  r3) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1866a.dir/']
+        ignore line: [ C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -D_REENTRANT C:/WinLibs/share/cmake-4.4/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_1866a.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\sebas\\AppData\\Local\\Temp\\cckVvmeh.s]
+        ignore line: [GNU C++20 (MinGW-W64 x86_64-ucrt-posix-seh  built by Brecht Sanders  r3) version 16.2.0 (x86_64-w64-mingw32)]
+        ignore line: [	compiled by GNU C version 16.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.28-GMP]
         ignore line: []
-        ignore line: [warning: MPFR header version 4.2.1 differs from library version 4.2.2.]
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
-        ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/14"]
-        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
-        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/include-fixed/x86_64-linux-gnu"]
-        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/include-fixed"]
-        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/../../../../x86_64-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "C:/WinLibs/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0"]
+        ignore line: [ignoring duplicate directory "C:/WinLibs/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/x86_64-w64-mingw32"]
+        ignore line: [ignoring duplicate directory "C:/WinLibs/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward"]
+        ignore line: [ignoring duplicate directory "C:/WinLibs/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include"]
+        ignore line: [ignoring nonexistent directory "D:/Temp/_/inst_gcc-16.2.0/share/gcc/include"]
+        ignore line: [ignoring nonexistent directory "/D/Temp/_/inst_gcc-16.2.0/share/gcc/include"]
+        ignore line: [ignoring duplicate directory "C:/WinLibs/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed"]
+        ignore line: [ignoring duplicate directory "C:/WinLibs/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [ignoring nonexistent directory "/mingw/include"]
         ignore line: [#include "..." search starts here:]
         ignore line: [#include <...> search starts here:]
-        ignore line: [ /usr/include/c++/14]
-        ignore line: [ /usr/include/x86_64-linux-gnu/c++/14]
-        ignore line: [ /usr/include/c++/14/backward]
-        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/14/include]
-        ignore line: [ /usr/local/include]
-        ignore line: [ /usr/include/x86_64-linux-gnu]
-        ignore line: [ /usr/include]
+        ignore line: [ C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0]
+        ignore line: [ C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/x86_64-w64-mingw32]
+        ignore line: [ C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward]
+        ignore line: [ C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include]
+        ignore line: [ C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include]
+        ignore line: [ C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed]
+        ignore line: [ C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include]
         ignore line: [End of search list.]
-        ignore line: [Compiler executable checksum: a0e1d70a4b6c50c7ed1b3d36dfd3f9a4]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1b7f7.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o /tmp/cccJE43b.s]
-        ignore line: [GNU assembler version 2.44 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.44]
-        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/]
-        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_1b7f7]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1b7f7.dir/link.txt --verbose=1]
+        ignore line: [Compiler executable checksum: 444861d4cb08fde927369a9f8b0c420c]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1866a.dir/']
+        ignore line: [ C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\sebas\\AppData\\Local\\Temp\\cckVvmeh.s]
+        ignore line: [GNU assembler version 2.47 (x86_64-w64-mingw32) using BFD version (Binutils for MinGW-W64 x86_64  built by Brecht Sanders  r3) 2.47.20260726]
+        ignore line: [COMPILER_PATH=C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/WinLibs/bin/../libexec/gcc/]
+        ignore line: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/WinLibs/bin/../lib/gcc/]
+        ignore line: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/]
+        ignore line: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\WinLibs\\bin\\g++.exe  -v -Wl -v CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_1866a.exe -Wl --out-implib libcmTC_1866a.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
         ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=/usr/bin/g++]
-        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper]
-        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
-        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
-        ignore line: [Target: x86_64-linux-gnu]
-        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 14.2.0-19' --with-bugurl=file:///usr/share/doc/gcc-14/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust --prefix=/usr --with-gcc-major-version-only --program-suffix=-14 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3]
+        ignore line: [COLLECT_GCC=C:\\WinLibs\\bin\\g++.exe]
+        ignore line: [COLLECT_LTO_WRAPPER=C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: ../configure --prefix=/D/Temp/_/inst_gcc-16.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/_/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 14.2.0 (Debian 14.2.0-19) ]
-        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/]
-        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1b7f7' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1b7f7.']
-        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/14/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccIepejh.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_1b7f7 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o]
-          arg [/usr/libexec/gcc/x86_64-linux-gnu/14/collect2] ==> ignore
+        ignore line: [gcc version 16.2.0 (MinGW-W64 x86_64-ucrt-posix-seh  built by Brecht Sanders  r3) ]
+        ignore line: [COMPILER_PATH=C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/WinLibs/bin/../libexec/gcc/]
+        ignore line: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/WinLibs/bin/../lib/gcc/]
+        ignore line: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/]
+        ignore line: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1866a.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1866a.']
+        link line: [ C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\sebas\\AppData\\Local\\Temp\\ccvQ8qRf.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_1866a.exe C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/WinLibs/bin/../lib/gcc -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_1866a.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker architecture flags [-m;i386pep]
+        link line: [ C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\sebas\\AppData\\Local\\Temp\\ccvQ8qRf.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_1866a.exe C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/WinLibs/bin/../lib/gcc -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_1866a.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+          arg [C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe] ==> ignore
           arg [-plugin] ==> ignore
-          arg [/usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so] ==> ignore
-          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccIepejh.res] ==> ignore
+          arg [C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll] ==> ignore
+          arg [-plugin-opt=C:/WinLibs/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\sebas\\AppData\\Local\\Temp\\ccvQ8qRf.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
-          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-ladvapi32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lshell32] ==> ignore
+          arg [-plugin-opt=-pass-through=-luser32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
-          arg [--build-id] ==> ignore
-          arg [--eh-frame-hdr] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
           arg [-m] ==> ignore
-          arg [elf_x86_64] ==> ignore
-          arg [--hash-style=gnu] ==> ignore
-          arg [--as-needed] ==> ignore
-          arg [-dynamic-linker] ==> ignore
-          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
-          arg [-pie] ==> ignore
+          arg [i386pep] ==> ignore
+          arg [-Bdynamic] ==> search dynamic
           arg [-o] ==> ignore
-          arg [cmTC_1b7f7] ==> ignore
-          arg [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o]
-          arg [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o]
-          arg [/usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o]
-          arg [-L/usr/lib/gcc/x86_64-linux-gnu/14] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/14]
-          arg [-L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu]
-          arg [-L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib]
-          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
-          arg [-L/lib/../lib] ==> dir [/lib/../lib]
-          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
-          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
-          arg [-L/usr/lib/gcc/x86_64-linux-gnu/14/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../..]
+          arg [cmTC_1866a.exe] ==> ignore
+          arg [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> obj [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o]
+          arg [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o] ==> obj [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o]
+          arg [-LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0] ==> dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0]
+          arg [-LC:/WinLibs/bin/../lib/gcc] ==> dir [C:/WinLibs/bin/../lib/gcc]
+          arg [-LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib] ==> dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib]
+          arg [-LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib] ==> dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib]
+          arg [-LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib] ==> dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib]
+          arg [-LC:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..] ==> dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_1866a.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
+          arg [--out-implib] ==> ignore
+          arg [libcmTC_1866a.dll.a] ==> ignore
+          arg [--major-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [--minor-image-version] ==> ignore
+          arg [0] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
-          arg [-lm] ==> lib [m]
+          arg [-lmingw32] ==> lib [mingw32]
           arg [-lgcc_s] ==> lib [gcc_s]
           arg [-lgcc] ==> lib [gcc]
-          arg [-lc] ==> lib [c]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ladvapi32] ==> lib [advapi32]
+          arg [-lshell32] ==> lib [shell32]
+          arg [-luser32] ==> lib [user32]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmingw32] ==> lib [mingw32]
           arg [-lgcc_s] ==> lib [gcc_s]
           arg [-lgcc] ==> lib [gcc]
-          arg [/usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o]
-          arg [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o]
-        ignore line: [collect2 version 14.2.0]
-        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccIepejh.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_1b7f7 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_1b7f7.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o]
-        linker tool for 'CXX': /usr/bin/ld
-        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
-        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
-        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
-        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/14] ==> [/usr/lib/gcc/x86_64-linux-gnu/14]
-        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
-        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib] ==> [/usr/lib]
-        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
-        collapse library dir [/lib/../lib] ==> [/lib]
-        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
-        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
-        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../..] ==> [/usr/lib]
-        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
-        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
-        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/14;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o] ==> obj [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o]
+          arg [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> obj [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        linker tool for 'CXX': Configured with: ../configure --prefix=/D/Temp/_/inst_gcc-16.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/_/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe -m;i386pep
+        remove lib [msvcrt]
+        remove lib [msvcrt]
+        collapse obj [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> [C:/WinLibs/x86_64-w64-mingw32/lib/crt2.o]
+        collapse obj [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o] ==> [C:/WinLibs/lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o]
+        collapse obj [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o] ==> [C:/WinLibs/x86_64-w64-mingw32/lib/default-manifest.o]
+        collapse obj [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> [C:/WinLibs/lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        collapse library dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0] ==> [C:/WinLibs/lib/gcc/x86_64-w64-mingw32/16.2.0]
+        collapse library dir [C:/WinLibs/bin/../lib/gcc] ==> [C:/WinLibs/lib/gcc]
+        collapse library dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib] ==> [C:/WinLibs/x86_64-w64-mingw32/lib]
+        collapse library dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib] ==> [C:/WinLibs/lib]
+        collapse library dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib] ==> [C:/WinLibs/x86_64-w64-mingw32/lib]
+        collapse library dir [C:/WinLibs/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..] ==> [C:/WinLibs/lib]
+        implicit libs: [stdc++;mingw32;gcc_s;gcc;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingw32;gcc_s;gcc;mingwex;kernel32]
+        implicit objs: [C:/WinLibs/x86_64-w64-mingw32/lib/crt2.o;C:/WinLibs/lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o;C:/WinLibs/x86_64-w64-mingw32/lib/default-manifest.o;C:/WinLibs/lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        implicit dirs: [C:/WinLibs/lib/gcc/x86_64-w64-mingw32/16.2.0;C:/WinLibs/lib/gcc;C:/WinLibs/x86_64-w64-mingw32/lib;C:/WinLibs/lib]
         implicit fwks: []
       
       
   -
     kind: "message-v1"
     backtrace:
-      - "/usr/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
-      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
-      - "/usr/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:2 (project)"
     message: |
-      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
-      GNU ld (GNU Binutils for Debian) 2.44
+      Running the CXX compiler's linker: "Configured with: ../configure --prefix=/D/Temp/_/inst_gcc-16.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/_/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe" "-v"
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "Configured with: ../configure --prefix=/D/Temp/_/inst_gcc-16.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/_/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe" "-V"
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "Configured with: ../configure --prefix=/D/Temp/_/inst_gcc-16.2.0/share/gcc --build=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt64 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt64 --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/_/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt64/include/libdl-win32   -march=nocona -msahf -mtune=generic -O2 -Wno-error=format' CXXFLAGS='-Wno-int-conversion  -march=nocona -msahf -mtune=generic -O2' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase -Wl,--high-entropy-va -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt64/share/binutils/bin/ld.exe" "--version"
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/WinLibs/share/cmake-4.4/Modules/FindGit.cmake:111 (find_program)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/FetchContent.cmake:1889 (find_package)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/FetchContent.cmake:1622 (__FetchContent_populateSubbuild)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/FetchContent.cmake:2160:EVAL:2 (__FetchContent_doPopulation)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/FetchContent.cmake:2160 (cmake_language)"
+      - "C:/WinLibs/share/cmake-4.4/Modules/FetchContent.cmake:2401 (__FetchContent_Populate)"
+      - "CMakeLists.txt:14 (FetchContent_MakeAvailable)"
+    mode: "program"
+    variable: "GIT_EXECUTABLE"
+    description: "Git command line client"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "git.cmd"
+      - "git"
+    candidate_directories:
+      - "C:/WinLibs/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/dotnet/"
+      - "C:/Program Files/playit_gg/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sebas/.dotnet/tools/"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/WinLibs/bin/"
+      - "C:/WinLibs/sbin/"
+      - "C:/WinLibs/"
+      - "C:/Program Files (x86)/Snake/bin/"
+      - "C:/Program Files (x86)/Snake/sbin/"
+      - "C:/Program Files (x86)/Snake/"
+      - "C:/Users/sebas/AppData/Local/Atlassian/SourceTree/git_local/bin/"
+    searched_directories:
+      - "C:/WinLibs/bin/git.cmd.com"
+      - "C:/WinLibs/bin/git.cmd.exe"
+      - "C:/WinLibs/bin/git.cmd"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/git.cmd.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/git.cmd.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/git.cmd"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/git.cmd.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/git.cmd.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/git.cmd"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/git.cmd.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/git.cmd.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/git.cmd"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/git.cmd.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/git.cmd.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/git.cmd"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.cmd.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.cmd.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.cmd"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/git.cmd.com"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/git.cmd.exe"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/git.cmd"
+      - "C:/Windows/System32/git.cmd.com"
+      - "C:/Windows/System32/git.cmd.exe"
+      - "C:/Windows/System32/git.cmd"
+      - "C:/Windows/git.cmd.com"
+      - "C:/Windows/git.cmd.exe"
+      - "C:/Windows/git.cmd"
+      - "C:/Windows/System32/wbem/git.cmd.com"
+      - "C:/Windows/System32/wbem/git.cmd.exe"
+      - "C:/Windows/System32/wbem/git.cmd"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd"
+      - "C:/Windows/System32/OpenSSH/git.cmd.com"
+      - "C:/Windows/System32/OpenSSH/git.cmd.exe"
+      - "C:/Windows/System32/OpenSSH/git.cmd"
+      - "C:/Program Files/dotnet/git.cmd.com"
+      - "C:/Program Files/dotnet/git.cmd.exe"
+      - "C:/Program Files/dotnet/git.cmd"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.cmd.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.cmd.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.cmd"
+      - "C:/Program Files (x86)/dotnet/git.cmd.com"
+      - "C:/Program Files (x86)/dotnet/git.cmd.exe"
+      - "C:/Program Files (x86)/dotnet/git.cmd"
+      - "C:/Program Files/playit_gg/bin/git.cmd.com"
+      - "C:/Program Files/playit_gg/bin/git.cmd.exe"
+      - "C:/Program Files/playit_gg/bin/git.cmd"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/git.cmd.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/git.cmd.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/git.cmd"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/git.cmd.com"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/git.cmd.exe"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/git.cmd"
+      - "C:/Program Files/Git/cmd/git.cmd.com"
+      - "C:/Program Files/Git/cmd/git.cmd.exe"
+      - "C:/Program Files/Git/cmd/git.cmd"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/git.cmd.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/git.cmd.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Python/Launcher/git.cmd"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/git.cmd.com"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/git.cmd.exe"
+      - "C:/Users/sebas/AppData/Local/Microsoft/WindowsApps/git.cmd"
+      - "C:/Users/sebas/.dotnet/tools/git.cmd.com"
+      - "C:/Users/sebas/.dotnet/tools/git.cmd.exe"
+      - "C:/Users/sebas/.dotnet/tools/git.cmd"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/git.cmd.com"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/git.cmd.exe"
+      - "C:/Users/sebas/AppData/Local/GitHubDesktop/bin/git.cmd"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd.com"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd.exe"
+      - "C:/Users/sebas/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd"
+      - "C:/Program Files/bin/git.cmd.com"
+      - "C:/Program Files/bin/git.cmd.exe"
+      - "C:/Program Files/bin/git.cmd"
+      - "C:/Program Files/sbin/git.cmd.com"
+      - "C:/Program Files/sbin/git.cmd.exe"
+      - "C:/Program Files/sbin/git.cmd"
+      - "C:/Program Files/git.cmd.com"
+      - "C:/Program Files/git.cmd.exe"
+      - "C:/Program Files/git.cmd"
+      - "C:/Program Files (x86)/bin/git.cmd.com"
+      - "C:/Program Files (x86)/bin/git.cmd.exe"
+      - "C:/Program Files (x86)/bin/git.cmd"
+      - "C:/Program Files (x86)/sbin/git.cmd.com"
+      - "C:/Program Files (x86)/sbin/git.cmd.exe"
+      - "C:/Program Files (x86)/sbin/git.cmd"
+      - "C:/Program Files (x86)/git.cmd.com"
+      - "C:/Program Files (x86)/git.cmd.exe"
+      - "C:/Program Files (x86)/git.cmd"
+      - "C:/WinLibs/bin/git.cmd.com"
+      - "C:/WinLibs/bin/git.cmd.exe"
+      - "C:/WinLibs/bin/git.cmd"
+      - "C:/WinLibs/sbin/git.cmd.com"
+      - "C:/WinLibs/sbin/git.cmd.exe"
+      - "C:/WinLibs/sbin/git.cmd"
+      - "C:/WinLibs/git.cmd.com"
+      - "C:/WinLibs/git.cmd.exe"
+      - "C:/WinLibs/git.cmd"
+      - "C:/Program Files (x86)/Snake/bin/git.cmd.com"
+      - "C:/Program Files (x86)/Snake/bin/git.cmd.exe"
+      - "C:/Program Files (x86)/Snake/bin/git.cmd"
+      - "C:/Program Files (x86)/Snake/sbin/git.cmd.com"
+      - "C:/Program Files (x86)/Snake/sbin/git.cmd.exe"
+      - "C:/Program Files (x86)/Snake/sbin/git.cmd"
+      - "C:/Program Files (x86)/Snake/git.cmd.com"
+      - "C:/Program Files (x86)/Snake/git.cmd.exe"
+      - "C:/Program Files (x86)/Snake/git.cmd"
+      - "C:/Users/sebas/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd.com"
+      - "C:/Users/sebas/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd.exe"
+      - "C:/Users/sebas/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd"
+      - "C:/WinLibs/bin/git.com"
+      - "C:/WinLibs/bin/git.exe"
+      - "C:/WinLibs/bin/git"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/git.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/git.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-8.0.442.6-hotspot/bin/git"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/git.com"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/git.exe"
+      - "C:/Program Files/Eclipse Adoptium/jre-18.0.2.101-hotspot/bin/git"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/git.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/git.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/git"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/git.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/git.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/git"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/git.com"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/git.exe"
+      - "C:/Program Files/Oculus/Support/oculus-runtime/git"
+      - "C:/Windows/System32/git.com"
+      - "C:/Windows/System32/git.exe"
+      - "C:/Windows/System32/git"
+      - "C:/Windows/git.com"
+      - "C:/Windows/git.exe"
+      - "C:/Windows/git"
+      - "C:/Windows/System32/wbem/git.com"
+      - "C:/Windows/System32/wbem/git.exe"
+      - "C:/Windows/System32/wbem/git"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git"
+      - "C:/Windows/System32/OpenSSH/git.com"
+      - "C:/Windows/System32/OpenSSH/git.exe"
+      - "C:/Windows/System32/OpenSSH/git"
+      - "C:/Program Files/dotnet/git.com"
+      - "C:/Program Files/dotnet/git.exe"
+      - "C:/Program Files/dotnet/git"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git"
+      - "C:/Program Files (x86)/dotnet/git.com"
+      - "C:/Program Files (x86)/dotnet/git.exe"
+      - "C:/Program Files (x86)/dotnet/git"
+      - "C:/Program Files/playit_gg/bin/git.com"
+      - "C:/Program Files/playit_gg/bin/git.exe"
+      - "C:/Program Files/playit_gg/bin/git"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/git.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/git.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/git"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/git.com"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/git.exe"
+      - "C:/Program Files (x86)/AOMEI Partition Assistant/git"
+      - "C:/Program Files/Git/cmd/git.com"
+    found: "C:/Program Files/Git/cmd/git.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WinLibs\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-8.0.442.6-hotspot\\bin"
+        - "C:\\Program Files\\Eclipse Adoptium\\jre-18.0.2.101-hotspot\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Oculus\\Support\\oculus-runtime"
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\windows\\System32\\OpenSSH"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\dotnet"
+        - "C:\\Program Files\\playit_gg\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\AOMEI Partition Assistant"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sebas\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sebas\\.dotnet\\tools"
+        - "C:\\Users\\sebas\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\sebas\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\WinLibs\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Snake"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/WinLibs"
+        - "C:/Program Files (x86)/Snake"
 ...

@@ -2,37 +2,37 @@
 	"sources" : 
 	[
 		{
-			"file" : "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/CMakeFiles/terminal_ctrl-populate"
+			"file" : "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/CMakeFiles/terminal_ctrl-populate"
 		},
 		{
-			"file" : "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/CMakeFiles/terminal_ctrl-populate.rule"
+			"file" : "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/CMakeFiles/terminal_ctrl-populate.rule"
 		},
 		{
-			"file" : "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/CMakeFiles/terminal_ctrl-populate-complete.rule"
+			"file" : "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/CMakeFiles/terminal_ctrl-populate-complete.rule"
 		},
 		{
-			"file" : "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-build.rule"
+			"file" : "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-build.rule"
 		},
 		{
-			"file" : "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-configure.rule"
+			"file" : "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-configure.rule"
 		},
 		{
-			"file" : "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-download.rule"
+			"file" : "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-download.rule"
 		},
 		{
-			"file" : "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-install.rule"
+			"file" : "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-install.rule"
 		},
 		{
-			"file" : "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-mkdir.rule"
+			"file" : "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-mkdir.rule"
 		},
 		{
-			"file" : "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-patch.rule"
+			"file" : "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-patch.rule"
 		},
 		{
-			"file" : "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-test.rule"
+			"file" : "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-test.rule"
 		},
 		{
-			"file" : "/home/sebus/Documents/C++/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-update.rule"
+			"file" : "C:/Users/sebas/Documents/GitHub/projet-snake/build/_deps/terminal_ctrl-subbuild/terminal_ctrl-populate-prefix/src/terminal_ctrl-populate-stamp/terminal_ctrl-populate-update.rule"
 		}
 	],
 	"target" : 
