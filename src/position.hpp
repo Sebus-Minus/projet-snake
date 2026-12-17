@@ -1,10 +1,9 @@
 #pragma once
 
 struct Position {
-    int x;
-    int y;
+    int x {};
+    int y {};
+    bool operator==(Position b) {return (x == b.x && y == b.y);}
 };
 
-bool operator==(Position const& a, Position const& b) {
-    return a.x == b.x && a.y == b.y;
-}
+Position newPos(int x, int y);
