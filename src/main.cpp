@@ -47,6 +47,8 @@ bool chooseBoardSize(int& width, int& height) {
     std::cout << "1 - Petit (25 x 10)\n";
     std::cout << "2 - Moyen (45 x 15)\n";
     std::cout << "3 - Grand (65 x 20)\n";
+    std::cout << "\n";
+    std::cout << "!!! Pensez à bien élargir votre terminal !!!\n";
     std::cout << "Echap - Retour au menu\n" << std::flush;
 
     while (true) {
@@ -108,7 +110,7 @@ bool captureMovementKey(KeyCode& newKey, char const* direction, MovementKeys con
             *key == assignedKeys.down ||
             *key == assignedKeys.left ||
             *key == assignedKeys.right) {
-            std::cout << "Cette touche est deja attribuee\n" << std::flush;
+            std::cout << "Cette touche est deja attribuee :c\n" << std::flush;
             continue;
         }
 
