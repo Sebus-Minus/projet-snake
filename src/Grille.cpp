@@ -9,6 +9,15 @@ bool Grille::isWall(Position pos) {
     return false;
 }
 
+bool Grille::isFood(Position pos) {
+        for (Position f : food) {
+            if (f == pos) {
+                return true;
+            }
+        }
+        return false;
+    }
+
 Grille newBoard(int width, int height) {
     Grille board {};
     board.width = width;

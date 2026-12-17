@@ -16,9 +16,12 @@ struct Snake{
     int score {};
     Grille board {};
 
+    bool isSnakeAt(Position pos) const;
     bool isStuck();
     void move();
     void turn(Directions newDir);
+    void spawnFood();
+    void grow(Position foodPos);
 };
 
 Snake newSnake(Grille board = newBoard(), int size = 5);
